@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+     <link rel="stylesheet" href="style.css">
+   
+    <title>Documen🌯</title>
+</head>
+<body>
+ 
+
+   <div class="crud">
+    <div class="head">
+        <h2>CRUD👍</h2>
+        <P>PRODUCT MANAGEMENT SYSTEM</P>
+    </div>
+
+
+
+
+    <div class="inputs">
+        <input placeholder="title" type="text" id="title">
+        <div class="price">
+            <input onkeyup="getTotal()" type="number" id="price" placeholder="price">
+             <input  onkeyup="getTotal()" type="number" id="taxas" placeholder="taxas">
+             <input  onkeyup="getTotal()" type="number" id="ads" placeholder="ads">
+             <input  onkeyup="getTotal()" type="number" id="discount" placeholder="discount">
+             <small onkeyup="getTotal()"  id="total"></small>
+        </div>
+        <input placeholder="count" type="number" id="count">
+        <input placeholder="category" type="number" id="category">
+        <button id="submit">Creat</button>
+    </div>
+     
+    <div class="outputs">
+        <div class="searchBlock">
+            <input type="text" id="search" placeholder="serach">
+            <div class="btnsearch">
+                <button id="serachTitle">Serach By Title</button>
+                 <button id="serachCatgory">Serach By Category</button>
+            </div>
+         </div>
+    </div>
+    <table>
+        <tr>
+            <th>id</th>
+            <th>title</th>
+            <th>price</th>
+            <th>ads</th>
+            <th>taxes</th>
+            <th>discount</th>
+             
+            <th>total</th>
+            <th>category</th>
+            <th>update</th>
+            <th>dalate</th>
+        </tr>
+        <tr>
+            <tbody>
+                <td>1</td>
+                <td>samsung</td>
+                <td>2000</td>
+                <td>100</td>
+                <td>100</td>
+                <td>100</td>
+                <td>2100</td>
+                <td>phone</td>
+                <th><button id="delate" ></button>delate</button></th>
+                <th><button id="update" ></button>update</button></th>
+            </tbody>
+
+        </tr>
+         <tr>
+            <tbody class="eee">
+                <td>1</td>
+                <td>samsung</td>
+                <td>2000</td>
+                <td>100</td>
+                <td>100</td>
+                <td>100</td>
+                <td>2100</td>
+                <td>phone</td>
+                <th><button id="delate" ></button>delate</button></th>
+                <th><button id="update" ></button>update</button></th>
+            </tbody>
+
+        </tr>
+         <tr>
+            <tbody>
+                <td>1</td>
+                <td>samsung</td>
+                <td>2000</td>
+                <td>100</td>
+                <td>100</td>
+                <td>100</td>
+                <td>2100</td>
+                <td>phone</td>
+                <th><button id="delate" ></button>delate</button></th>
+                <th><button id="update" ></button>update</button></th>
+            </tbody>
+
+        </tr>
+         <tr>
+            <tbody>
+                <td>1</td>
+                <td>samsung</td>
+                <td>2000</td>
+                <td>100</td>
+                <td>100</td>
+                <td>100</td>
+                <td>2100</td>
+                <td>phone</td>
+                <th><button id="delate" ></button>delate</button></th>
+                <th><button id="update" ></button>update</button></th>
+            </tbody>
+
+        </tr>
+    </table>
+   </div>
+ 
+
+   <script src="maain.js"></script>  
+</html>
